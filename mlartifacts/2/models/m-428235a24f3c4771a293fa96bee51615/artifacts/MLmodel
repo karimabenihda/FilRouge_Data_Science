@@ -1,0 +1,20 @@
+artifact_path: mlflow-artifacts:/2/models/m-428235a24f3c4771a293fa96bee51615/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.13.2
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.11.9
+mlflow_version: 3.10.1
+model_id: m-428235a24f3c4771a293fa96bee51615
+model_size_bytes: 388780
+model_uuid: m-428235a24f3c4771a293fa96bee51615
+prompts: null
+run_id: e2864cbec5b543cf96a9506f1a34a09b
+utc_time_created: '2026-03-19 15:36:34.742483'
